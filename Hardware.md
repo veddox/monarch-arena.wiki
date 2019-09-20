@@ -1,5 +1,7 @@
 # Arena hardware description
 
+[Master copy](https://github.com/veddox/monarch-arena/blob/master/hardware.md)
+
 The purpose of the Zoo2 butterfly arenas is to study visual navigation in 
 monarch butterflies (*Danaus plexippus*).
 
