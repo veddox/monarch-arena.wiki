@@ -4,8 +4,8 @@ This is the Monarch arena wiki. It is provided for convenience sake, the primary
 
 ### Contents
 
-- Basics
+- [Basics](https://github.com/veddox/monarch-arena/wiki/Basics)
 
-- Hardware
+- [Hardware](https://github.com/veddox/monarch-arena/wiki/Hardware)
 
-- API
+- [API](https://github.com/veddox/monarch-arena/wiki/API)
